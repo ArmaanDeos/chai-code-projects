@@ -1,49 +1,98 @@
----
-# Mintlify-Inspired  Website (Frontend Assignment)
+# Cursor-Inspired Developer Tool Landing Page
 
-A **pixel-accurate frontend recreation** of the Mintlify marketing website, built using **pure HTML and CSS**.
-This project demonstrates the ability to translate real-world SaaS designs into clean, scalable, and production-ready frontend code.
----
+### Frontend Assignment – Pixel Accurate Desktop Implementation
 
-## ✨ Project Highlights
+A **desktop-first, pixel-accurate recreation** of a modern developer tool landing page inspired by Cursor.com.
 
-- Pixel-perfect layout matching real product UI
-- Modern SaaS design patterns
-- CSS Grid & Flexbox–based layouts
-- Responsive container system
-- Clean, readable, and maintainable codebase
-- No JavaScript frameworks or UI libraries
+This project focuses entirely on **visual precision, layout accuracy, and frontend fundamentals** using pure HTML and CSS — without frameworks, JavaScript, or UI libraries.
 
 ---
 
-## 🎯 Purpose of This Assignment
+## 🎯 Assignment Objective
 
-The goal of this assignment was to:
+The purpose of this assignment was to:
 
-- Accurately replicate complex UI sections from design references
-- Demonstrate strong layout and styling skills using HTML & CSS
-- Apply real-world frontend engineering best practices
-- Maintain consistency in spacing, typography, and visual hierarchy
+- Accurately replicate a real-world SaaS landing page
+- Match typography, layout structure, spacing, and hierarchy
+- Demonstrate strong HTML & CSS fundamentals
+- Follow strict technical constraints
+- Deliver production-quality frontend structure
+
+This implementation prioritizes **precision over creativity**.
 
 ---
 
-## 🧱 Implemented Sections
+## 📌 Constraints Followed
 
-- **Hero Section** with CTA and layered background
-- **Feature Highlights** with grid and full-width cards
-- **Enterprise Section** with light background and split layout
-- **Customer Story Section** with background image and overlay
-- **Customers / Case Studies Grid**
-  - 4-card layout
-  - 1240px max-width container
-  - Centered white logo overlays
-  - Hover effects
+- Desktop-only implementation (no responsiveness required)
+- No JavaScript
+- No TailwindCSS
+- No CSS frameworks
+- No animations or advanced effects
+- No UI libraries
+- Pure HTML5 and CSS3
 
-- **Call-to-Action (CTA) Section**
-- **Footer**
-  - Multi-column navigation
-  - Security badge
-  - System status indicator
+---
+
+## 🧱 Sections Implemented
+
+### 1. Top Navigation Bar
+
+- Logo
+- Navigation links
+- Primary CTA
+- Dark background layout
+
+### 2. Hero Section
+
+- Large headline
+- Supporting description
+- Primary call-to-action
+- Product preview image
+
+### 3. Trusted By
+
+- Horizontal company logo row
+
+### 4. Feature Sections (3 Blocks)
+
+- Two-column layout (text + image)
+- Alternating content alignment
+
+### 5. Feature Cards Section
+
+- Section heading
+- 3–4 card grid layout
+
+### 6. Testimonials
+
+- Quote cards
+- Author name and role
+
+### 7. Use Cases / Stories
+
+- Image + short descriptive content cards
+
+### 8. Changelog / Updates
+
+- Structured list layout with dates
+
+### 9. Team / About Section
+
+- Large image
+- Company description
+- CTA
+
+### 10. Final CTA
+
+- Prominent heading
+- Single primary button
+
+### 11. Footer
+
+- Multi-column navigation
+- Company info
+- Structured layout hierarchy
 
 ---
 
@@ -53,23 +102,57 @@ The goal of this assignment was to:
 - **CSS3**
   - Flexbox
   - CSS Grid
-  - Pseudo-elements (`::after`)
-  - Aspect-ratio handling
+  - Absolute positioning
+  - Pseudo-elements
+  - Structured container system
 
-- **Font:** Inter (Google Fonts)
-- **Icons:** Font Awesome
+- **Fonts:** Google Fonts (Inter / Manrope)
+- **Icons:** Inline SVG only (no icon libraries)
 
 ---
 
-## 🎨 UI & CSS Techniques Used
+## 🎨 Design Implementation Focus
 
-- Grid-based layouts for complex sections
-- Flexbox for alignment and centering
-- Overlay gradients using pseudo-elements
-- Centered logo overlays with absolute positioning
-- Smooth hover effects without JavaScript
-- Image scaling with `object-fit`
-- Reusable container and spacing system
+This project carefully replicates:
+
+- Typography scale and hierarchy
+- Font weight distribution
+- Dark carbon color palette
+- Section spacing rhythm
+- Grid proportions and alignment
+- Button styling and visual emphasis
+- Clean content hierarchy
+- Consistent layout structure across sections
+
+No animations or interactivity were added, as required.
+
+---
+
+## 🖥 Screenshots
+
+### Hero Section
+
+![Hero Section](assets/img/ss/hero.png)
+
+### Feature Sections
+
+![Features](assets/img/ss/feature.png)
+
+### Testimonials
+
+![Testimonials](assets/img/ss/testimonial.png)
+
+### Changelog / Updates
+
+![Changelog](assets/img/ss/changelog.png)
+
+### Final CTA
+
+![Final CTA](assets/img/ss/cta.png)
+
+### Footer
+
+![Footer](assets/img/ss/footer.png)
 
 ---
 
@@ -78,84 +161,41 @@ The goal of this assignment was to:
 ```
 /
 ├── index.html
-├── style.css
 └── assets/
-    ├── images/
-    │   ├── customer-1.webp
-    │   ├── customer-2.webp
-    │   ├── customer-3.webp
-    │   ├── customer-4.webp
-    │   └── customer-story.svg
-    └── logos/
-        ├── logo-perplexity.svg
-        ├── logo-x.svg
-        ├── logo-kalshi.svg
-        └── logo-mintlify.svg
+    ├── css/
+    │   └── style.css
+    └── img/
+        ├── ss/              # Screenshots
+        ├── logo.svg
+        ├── hero.png
+        ├── feature-1.png
+        └── ...other images
 ```
 
 ---
 
-## 🖥 Screenshots
-
-### Homepage – Hero & Features
-
-![Hero Section](screenshots/hero.png)
-
-### Documentation Preview
-
-![Documentation Preview](screenshots/preview.png)
-
-### Trusted By / Logos
-
-![Trusted By / Logos](screenshots/trusted.png)
-
-### Feature Highlights
-
-![ Feature Highlights](screenshots/feature.png)
-
-### Intelligent Assistant / UI Preview
-
-![ Intelligent Assistant / UI Preview](screenshots/ai-assistence.png)
-
-### Enterprise Features Section
-
-![ Enterprise Features Section](screenshots/enterprise.png)
-
-### Case Studies / Customer Stories
-
-![ Case Studies / Customer Stories](screenshots/case-studies.png)
-
-### Final Call-To-Action
-
-![ Final Call-To-Action](screenshots/cta.png)
-
-### Footer
-
-![Footer](screenshots/footer.png)
-
----
-
-## 🚀 Getting Started
-
-No setup required.
+## 🚀 How to Run
 
 1. Clone or download the repository
 2. Open `index.html` in your browser
-3. View the site locally
+3. View the desktop layout
+
+No setup, build tools, or dependencies required.
 
 ---
 
 ## 📌 Notes
 
-- This project focuses exclusively on **layout, styling, and UI accuracy**
-- No JavaScript functionality or backend integration was required
-- All hover effects and interactions are CSS-only
+- Built to demonstrate strong frontend layout fundamentals
+- Focused entirely on structure and visual replication
+- Desktop-only implementation per assignment instructions
+- Clean and maintainable CSS architecture
 
 ---
 
 ## 👤 Author
 
-**Frontend Assignment Submission - Armaan Ahmad**
-Designed and implemented with attention to real-world SaaS UI standards and clean frontend architecture.
+**Armaan Ahmad**  
+Frontend Assignment Submission
 
----
+Focused on pixel-accurate SaaS UI implementation and clean frontend architecture.
